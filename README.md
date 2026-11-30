@@ -1,7 +1,7 @@
 ### Hi, I'm Jonas
 
 I build tools for people who work alongside AI agents.\
-我做给「和 AI agent 一起干活的人」用的工具。
+我为和 AI agent 一起干活的人做工具。
 
 ---
 
