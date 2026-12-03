@@ -3,6 +3,8 @@
 I build tools for people who work alongside AI agents.\
 我为和 AI agent 一起干活的人做工具。
 
+[Personal website / 个人主页](https://jonas.jonas-secret-mail.workers.dev/) · [BLOG](https://jonas.jonas-secret-mail.workers.dev/posts/) · [Projects / 个人项目](https://jonas.jonas-secret-mail.workers.dev/projects/)
+
 ---
 
 **[Rake](https://github.com/JonasJoe233/rake-mac)** · macOS disk cleaner · Swift\
@@ -16,7 +18,8 @@ Keep the lessons. Reuse them next time. Turn task findings and your corrections 
 → [Try one skill / 从一个已有技能开始](https://github.com/JonasJoe233/skill-creator#try-one-existing-skill)
 
 **[md-open-in-obsidian](https://github.com/JonasJoe233/md-open-in-obsidian)** · Finder → Obsidian · Python\
-Double-click a `.md` file in Finder and land on that exact note in Obsidian, not your last tab.
+Double-click a `.md` file in Finder and land on that exact note in Obsidian, not your last tab.\
+双击 Markdown，直接打开对应笔记，再验证是否跳转正确。
 
 ---
 
