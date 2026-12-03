@@ -3,7 +3,7 @@
 I build tools for people who work alongside AI agents.\
 我为和 AI agent 一起干活的人做工具。
 
-[Personal website / 个人主页](https://jonas.jonas-secret-mail.workers.dev/) · [BLOG](https://jonas.jonas-secret-mail.workers.dev/posts/) · [Projects / 个人项目](https://jonas.jonas-secret-mail.workers.dev/projects/)
+[Personal website / 个人主页](https://jonas.openfield.workers.dev/) · [BLOG](https://jonas.openfield.workers.dev/posts/) · [Projects / 个人项目](https://jonas.openfield.workers.dev/projects/)
 
 ---
 
