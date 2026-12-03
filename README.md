@@ -10,8 +10,10 @@ Your AI agent fills up your Mac but can't clean outside its sandbox. Rake maps y
 把 Mac 磁盘画成一张地图，看清空间去哪了再清理。\
 → [Download / 下载](https://jonasjoe233.github.io/rake-mac/)
 
-**[skill-creator](https://github.com/JonasJoe233/skill-creator)** · Claude Code plugin · Python\
-Build agent skills that compound: append-only run archives, a model-maintained wiki, and an eval gate before any update ships.
+**[Agent Knowhow](https://github.com/JonasJoe233/skill-creator)** · Claude Code plugin · Python\
+Keep the lessons. Reuse them next time. Turn task findings and your corrections into reusable knowledge and skills, with changes reviewed before applying them.\
+让 Agent 复用做过的经验。保存任务中的发现与纠正，技能更新由你审阅。\
+→ [Try one skill / 从一个已有技能开始](https://github.com/JonasJoe233/skill-creator#try-one-existing-skill)
 
 **[md-open-in-obsidian](https://github.com/JonasJoe233/md-open-in-obsidian)** · Finder → Obsidian · Python\
 Double-click a `.md` file in Finder and land on that exact note in Obsidian, not your last tab.
